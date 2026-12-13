@@ -40,21 +40,45 @@ Though some initial development and design work happened outside GitHub, the ent
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/91d25585-760c-4d0d-ba22-828522b1eaa6" />
 
 
-## 📂 File Structure
+## 📁 File Structure
 
-├── index.html
-├── Home.html
-├── about.html
-├── health.html
-├── workout.html
-├── feedback1.html
-├── Login.html
-├── Leftframe.html
-├── Titletop.html
-├── ackn.html
-├── images/
-├── styles/
-└── assets/
+```text
+project/
+│
+├── index.html          # Main entry point / landing page
+├── Home.html           # Home page
+├── Login.html          # Login page
+├── Leftframe.html      # Left navigation frame
+├── Titletop.html       # Top title/header frame
+│
+├── about.html          # About section
+├── health.html         # Health-related section
+├── workout.html        # Workout section
+├── feedback1.html      # Feedback page
+├── ackn.html           # Acknowledgements page
+├── ackno.html          # Additional acknowledgement page
+│
+├── images/             # Images used throughout the website
+│   ├── aboutpic.jpg
+│   ├── feedpic.jpg
+│   ├── food.jpg
+│   ├── green2.jpg
+│   ├── leftpic.jpg
+│   ├── pila.jpg
+│   ├── together.jpg
+│   ├── weight.jpg
+│   ├── yogalogin.jpg
+│   ├── dumb.jpg
+│   └── preview.png
+│
+├── styles/             # CSS stylesheets
+├── assets/             # Additional project assets
+│
+└── README.md           # Project documentation
+```
+
+**Main Entry Point:** `index.html` is the starting point of the website.
+
 
 
 > ✅ The main entry point and landing page is `index.html`.
